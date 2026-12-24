@@ -1,7 +1,9 @@
 import os
 
-# v1 draft line
-ENTRY = "I tried to stop you at 2 a.m.; you negotiated with the cheese."
+# v2: the fridge is not helpless, it is an accomplice. It kept the
+# footage and kept quiet -- guilt and loyalty in one breath, and the
+# punch ("I said nothing") lands last. 14 words, 79 characters.
+ENTRY = "Snacks gone? I have 2 a.m. footage of you sleep-eating, and I said nothing."
 
 
 def main() -> None:
